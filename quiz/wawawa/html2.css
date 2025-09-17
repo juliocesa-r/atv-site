@@ -1,0 +1,72 @@
+body {
+   background-image: url(https://img.freepik.com/fotos-premium/fundo-roxo-grafico-textura-moderna-desfocado-fundo-de-design-digital-abstrato_97567-1072.jpg);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fdfdff;
+    color: #c7c3c3;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+h2:hover {
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-weight: 300;
+    transition: all 0.3s ease;
+}
+
+h3:hover {
+    color: #f7f5f5;
+    transform: scale(1.05);
+}
+
+.caixa {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.caixa:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+.container h2, .container h3 {
+    margin-top: 20px;
+}

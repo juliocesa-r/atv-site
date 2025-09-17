@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site</title>
+  <link rel="stylesheet" href="html2.css">
+</head>
+<body>
+
+<h2>Responda ao Quiz</h2>
+
+<form id="quizForm">
+  <div class="question">
+    <h3>1. Como que todo código de HTML começa?</h3>
+    <label><input type="radio" name="q1" value="a"> div/div </label>
+    <label><input type="radio" name="q1" value="b"> head/head </label>
+    <label><input type="radio" name="q1" value="c"> DOCTYPE html </label>
+  </div>
+
+  <div class="question">
+    <h3>2. Qual propriedade é usada para alterar a cor de fundo de um elemento?</h3>
+    <label><input type="radio" name="q2" value="a"> color </label>
+    <label><input type="radio" name="q2" value="b"> background-style </label>
+    <label><input type="radio" name="q2" value="c"> background-color </label>
+  </div>
+
+  <div class="question">
+    <h3>3. Qual instrução gera saída no console do navegador?</h3>
+    <label><input type="radio" name="q3" value="a"> document.write()</label>
+    <label><input type="radio" name="q3" value="b"> console.log()</label>
+    <label><input type="radio" name="q3" value="c"> alert() </label>
+  </div>
+
+  <div class="question">
+    <h3>4. Qual tecnologia deixa um site interativo?</h3>
+    <label><input type="radio" name="q4" value="a"> JavaScript </label>
+    <label><input type="radio" name="q4" value="b"> HTML </label>
+    <label><input type="radio" name="q4" value="c"> CSS </label>
+  </div>
+
+  <div class="question">
+    <h3>5. Em JavaScript, qual valor representa verdadeiro ou falso?</h3>
+    <label><input type="radio" name="q5" value="a"> true/fake </label>
+    <label><input type="radio" name="q5" value="b"> true/false </label>
+    <label><input type="radio" name="q5" value="c"> yes/no </label>
+  </div>
+
+  <div class="question">
+    <h3>6. Qual atributo usamos para definir o endereço de um link na tag &lt;a&gt;?</h3>
+    <label><input type="radio" name="q6" value="a"> src </label>
+    <label><input type="radio" name="q6" value="b"> link </label>
+    <label><input type="radio" name="q6" value="c"> href </label>
+  </div>
+
+  <div class="question">
+    <h3>7. Como mudar a cor do texto com CSS?</h3>
+    <label><input type="radio" name="q7" value="a"> text-color: red; </label>
+    <label><input type="radio" name="q7" value="b"> color: red; </label>
+    <label><input type="radio" name="q7" value="c"> font-color: red; </label>
+  </div>
+
+  <div class="question">
+    <h3>8. Como declarar uma variável em JavaScript?</h3>
+    <label><input type="radio" name="q8" value="a"> var nome = "Maria"; </label>
+    <label><input type="radio" name="q8" value="b"> int nome = "Maria"; </label>
+    <label><input type="radio" name="q8" value="c"> let nome: "Maria" </label>
+  </div>
+
+  <div class="question">
+    <h3>9. Qual destes é um operador de comparação em JavaScript?</h3>
+    <label><input type="radio" name="q9" value="a"> == </label>
+    <label><input type="radio" name="q9" value="b"> ++ </label>
+    <label><input type="radio" name="q9" value="c"> && </label>
+  </div>
+
+  <button type="button" onclick="calcularResultado()">Ver Resultado</button>
+</form>
+
+<div id="result" class="result"></div>
+
+<script src="javaodograu.js"></script>
+</body>
+</html>
